@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Hugo Story</title>
+    <link>/</link>
+    <description>Recent content on Hugo Story</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <copyright>{year}</copyright>
+    <lastBuildDate>Sat, 28 Feb 2026 17:35:45 +0300</lastBuildDate>
+    <atom:link href="/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Projects</title>
+      <link>/posts/projects/</link>
+      <pubDate>Sat, 28 Feb 2026 17:35:45 +0300</pubDate>
+      <guid>/posts/projects/</guid>
+      <description>&lt;h1 id=&#34;my-projects&#34;&gt;My Projects&lt;/h1&gt;&#xA;&lt;p&gt;Below are some of my academic and personal projects.&lt;/p&gt;&#xA;&lt;hr&gt;&#xA;&lt;h2 id=&#34;1-car-dealership-system&#34;&gt;1. Car Dealership System&lt;/h2&gt;&#xA;&lt;p&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br&gt;&#xA;A multi-layer Java application for managing car sales, customers and test drives.&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Technologies:&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Java&lt;/li&gt;&#xA;&lt;li&gt;Gradle&lt;/li&gt;&#xA;&lt;li&gt;PostgreSQL&lt;/li&gt;&#xA;&lt;li&gt;JUnit&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;&lt;strong&gt;Features:&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Add and manage cars&lt;/li&gt;&#xA;&lt;li&gt;Register customers&lt;/li&gt;&#xA;&lt;li&gt;Schedule test drives&lt;/li&gt;&#xA;&lt;li&gt;Data validation and business logic separation&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;GitHub: &lt;a href=&#34;https://github.com/DoanXuanBach/your-repo&#34;&gt;https://github.com/DoanXuanBach/your-repo&lt;/a&gt;&lt;/p&gt;&#xA;&lt;hr&gt;&#xA;&lt;h2 id=&#34;2-linux-administration-lab&#34;&gt;2. Linux Administration Lab&lt;/h2&gt;&#xA;&lt;p&gt;&lt;strong&gt;Description:&lt;/strong&gt;&lt;br&gt;&#xA;A set of Bash scripts for system monitoring and log analysis.&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Technologies:&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Bash&lt;/li&gt;&#xA;&lt;li&gt;Linux CLI&lt;/li&gt;&#xA;&lt;li&gt;grep, sed, awk&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;&lt;strong&gt;Tasks implemented:&lt;/strong&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>About</title>
+      <link>/posts/about/</link>
+      <pubDate>Sat, 28 Feb 2026 17:35:35 +0300</pubDate>
+      <guid>/posts/about/</guid>
+      <description>&lt;h1 id=&#34;about-me&#34;&gt;About Me&lt;/h1&gt;&#xA;&lt;p&gt;My name is Doan Xuan Bach.&lt;/p&gt;&#xA;&lt;p&gt;I am a student at ITMO University.&lt;/p&gt;&#xA;&lt;h2 id=&#34;skills&#34;&gt;Skills&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;C#&lt;/li&gt;&#xA;&lt;li&gt;Python&lt;/li&gt;&#xA;&lt;li&gt;PostgreSQL&lt;/li&gt;&#xA;&lt;li&gt;Git &amp;amp; GitHub&lt;/li&gt;&#xA;&lt;li&gt;Linux&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;education&#34;&gt;Education&lt;/h2&gt;&#xA;&lt;p&gt;Currently studying Software Engineering.&lt;/p&gt;&#xA;&lt;h2 id=&#34;contact&#34;&gt;Contact&lt;/h2&gt;&#xA;&lt;p&gt;Email: &lt;a href=&#34;mailto:Bachxtx13@gmail.com&#34;&gt;Bachxtx13@gmail.com&lt;/a&gt;&#xA;GitHub: &lt;a href=&#34;https://github.com/DoanXuanBach&#34;&gt;https://github.com/DoanXuanBach&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>
